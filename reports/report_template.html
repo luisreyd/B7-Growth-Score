@@ -1,7 +1,21 @@
 <!DOCTYPE html>
 <html>
+<head>
+    <title>B7 Growth Score - Reporte {{unique_key}}</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+    </style>
+</head>
 <body>
-    <h1>B7 Growth Score - Reporte Diagnóstico</h1>
-    <p>Plantilla de reporte</p>
+    <h1>Reporte Diagnóstico B7 Growth Score</h1>
+    <p>Unique Key: {{unique_key}}</p>
+    
+    <!-- Campos dinámicos -->
+    <div>
+        <h2>Datos del Diagnóstico</h2>
+        <p>Nombre: {{nombre}}</p>
+        <p>Email: {{email}}</p>
+        <p>Puntaje Total: {{puntaje_total}}</p>
+    </div>
 </body>
 </html>
